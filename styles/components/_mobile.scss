@@ -44,6 +44,16 @@ input[type=email] {
     }
 }
 
+.form-label-row {
+    @include mix.flex($direction: row, $justify: space-between);
+    width: 100%;
+
+    .error-message {
+        visibility: hidden;
+        color: token.$red;
+    }
+}
+
 .card-main-container {
     picture {
     width: 100%;
@@ -86,6 +96,27 @@ input[type=email] {
 .btn-success {
     margin-top: auto;
     margin-bottom: token.$spacing-900;
+
+    &:hover {
+        cursor: pointer;
+    }
+
+    &:active {
+        background: token.$gradient-red;
+    }
+}
+
+.form.error {
+
+    .form-control {
+        border-color: token.$red;
+        color: token.$red;
+        background: rgb(235, 201, 194);
+    }
+
+    .error-message {
+        visibility: visible;
+    }
 }
 
 /* image styling */
