@@ -43,9 +43,13 @@ input[type=email] {
         color: token.$grey;
     }
 }
-picture {
+
+.card-main-container {
+    picture {
     width: 100%;
 }
+}
+
 
 .btn {
     @include mix.min-width-height();
@@ -68,7 +72,20 @@ picture {
 }
 
 .success-registration {
-    display: none;
+    min-height: 100vh;
+    @include mix.flex();
+}
+
+.registration-info {
+    @include mix.flex($align: flex-start);
+    gap: token.$spacing-400;
+    padding: 0rem token.$spacing-300;
+    margin-top: token.$spacing-1300;
+}
+
+.btn-success {
+    margin-top: auto;
+    margin-bottom: token.$spacing-900;
 }
 
 /* image styling */
@@ -76,4 +93,8 @@ picture {
     width: 100%;
     @include mix.flex();
     margin-bottom: token.$spacing-500;
+}
+
+.hide {
+    display: none;
 }
