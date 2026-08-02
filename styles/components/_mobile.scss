@@ -1,0 +1,79 @@
+@use '../global/variables' as token;
+@use '../global/mixins.scss' as mix;
+
+
+/* styling */
+
+.card-main-container {
+    @include mix.flex();
+}
+
+.main-content {
+    padding: 0rem token.$spacing-400;
+}
+
+.slogan {
+    margin: token.$spacing-300 0rem;
+}
+
+.features {
+    @include mix.flex($align: flex-start);
+    gap: token.$spacing-200;
+    margin-bottom: 4rem;
+}
+.feature {
+    @include mix.flex($direction: row);
+    gap: token.$spacing-200;
+}
+
+.form {
+    @include mix.flex($align: flex-start);
+}
+
+input[type=email] {
+    @include mix.min-width-height();
+    border: 1px solid token.$grey;
+    border-radius: 0.8rem;
+    margin-bottom: token.$spacing-300;
+    margin-top: token.$spacing-100;
+    padding-left: token.$spacing-300;
+    &::placeholder {
+        font-family: "Roboto", sans-serif;
+        font-size: 1.6rem;
+        color: token.$grey;
+    }
+}
+picture {
+    width: 100%;
+}
+
+.btn {
+    @include mix.min-width-height();
+    background-color: token.$blue-800;
+    color: token.$white;
+    border: none;
+    border-radius: 0.8rem;
+
+    &:hover {
+        cursor: pointer;
+    }
+
+    &:active {
+        background: token.$gradient-red;
+    }
+}
+
+.attribution {
+    margin-top: auto;
+}
+
+.success-registration {
+    display: none;
+}
+
+/* image styling */
+.hero-img {
+    width: 100%;
+    @include mix.flex();
+    margin-bottom: token.$spacing-500;
+}

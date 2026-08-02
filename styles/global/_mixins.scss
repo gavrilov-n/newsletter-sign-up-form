@@ -4,3 +4,8 @@
     justify-content: $justify;
     align-items: $align;
 }
+
+@mixin min-width-height($width: 32.7rem, $height: 5.6rem) {
+    min-width: $width;
+    min-height: $height;
+}
