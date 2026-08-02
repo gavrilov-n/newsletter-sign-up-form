@@ -1,0 +1,17 @@
+/* Text  */
+
+$text-preset : (
+    "heading": (font-size: 5.6rem, line-height: 100%, letter-spacing: 0rem, font-weight: 700),
+    "heading-mobile": (font-size: 4rem, line-height: 100%, letter-spacing: 0rem, font-weight: 700),
+    "text-bold": (font-size: 1.6rem, line-height: 150%, letter-spacing: 0rem, font-weight: 700),
+    "text-normal": (font-size: 1.6rem, line-height: 150%, letter-spacing: 0rem, font-weight: 400),
+    "form-helper": (font-size: 1.2rem, line-height: 150%, letter-spacing: 0rem, font-weight: 700),
+);
+
+@each $key, $map in $text-preset {
+    .text-preset-#{$key} {
+        @each $property, $val in $map {
+            #{$property}: $val;
+        }
+    }
+}
