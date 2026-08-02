@@ -2,16 +2,17 @@
 @use '../global/mixins' as mix;
 
 
-@media (min-width: 768px) and (max-width: 1440px) {
+@media (min-width: 768px) and (max-width: 1439px) {
     body {
         background-color: token.$blue-800;
     }
     
     .card-main-container {
+        margin-top: auto;
         @include mix.min-width-height(608px, 878px);
         background-color: token.$white;
         border-radius:36px ;
-        padding: 40px;
+        padding: token.$spacing-500;
     }
     .text-preset-heading-mobile {
         font-size: 56px;

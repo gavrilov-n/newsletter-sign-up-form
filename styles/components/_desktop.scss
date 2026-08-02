@@ -1,0 +1,35 @@
+@use '../global/variables' as token;
+@use '../global/mixins' as mix;
+
+
+@media (min-width: 1440px) {
+    body {
+        background-color: token.$blue-800;
+    }
+    .card-main-container {
+        margin-top: auto;
+        @include mix.flex($direction: row);
+        flex-flow: row-reverse;
+        max-width: 904px;
+        background-color: token.$white;
+        padding: token.$spacing-400;
+        border-radius: 36px;
+    }
+    .hero-img {
+        margin-bottom: 0px;
+    }
+    .text-preset-heading-mobile {
+        font-size: 56px;
+    }
+
+    .success-registration {
+        @include mix.min-width-height(504px, 520px);
+        max-width: 504px;
+        max-height: 520px;
+        background-color: token.$white;
+        margin-top: auto;
+        border-radius: 36px;
+        padding: token.$spacing-800;
+        gap: token.$spacing-400;
+    }
+}
