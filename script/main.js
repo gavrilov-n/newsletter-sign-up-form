@@ -25,6 +25,8 @@ subscribeButton.addEventListener('click', (e) => {
 
 dismissButton.addEventListener('click', (e) => {
     e.preventDefault();
+    email.value = '';
+    form.classList.remove('error');
     successPage.classList.add('hide');
     mainCard.classList.remove('hide');
 })

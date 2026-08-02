@@ -3,9 +3,11 @@
 
 
 /* styling */
-
 .card-main-container {
     @include mix.flex();
+    picture {
+    width: 100%;
+    }
 }
 
 .main-content {
@@ -34,6 +36,7 @@ input[type=email] {
     @include mix.min-width-height();
     border: 1px solid token.$grey;
     border-radius: 0.8rem;
+    width: 100%;
     margin-bottom: token.$spacing-300;
     margin-top: token.$spacing-100;
     padding-left: token.$spacing-300;
@@ -54,14 +57,9 @@ input[type=email] {
     }
 }
 
-.card-main-container {
-    picture {
-    width: 100%;
-}
-}
-
 
 .btn {
+    width: 100%;
     @include mix.min-width-height();
     background-color: token.$blue-800;
     color: token.$white;
@@ -111,7 +109,7 @@ input[type=email] {
     .form-control {
         border-color: token.$red;
         color: token.$red;
-        background: rgb(235, 201, 194);
+        background: rgb(240, 227, 224);
     }
 
     .error-message {
